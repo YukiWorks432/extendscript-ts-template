@@ -206,8 +206,8 @@ importers:
         specifier: 12.3.1
         version: 12.3.1(rollup@4.67.4)(tslib@2.9.1)(typescript@4.9.5)
       extendscript-compat:
-        specifier: ^1.2.0
-        version: 1.2.0(rollup@4.67.4)
+        specifier: ^1.2.1
+        version: 1.2.1(rollup@4.67.4)
       oxfmt:
         specifier: ^0.75.0
         version: 0.75.0
@@ -738,8 +738,8 @@ packages:
     resolution: {integrity: sha512-Vj1jF3cPfxg7OAfoI7QnVKLoILlm2JF9pnVHrX8qx7AHMiYWT+NDAA7jChlNgRS4WTLc/fD1lXLmPixluj+3Gg==}
     engines: {node: '>=6.9.0'}
 
-  '@eslint-community/regexpp@4.12.2':
-    resolution: {integrity: sha512-EriSTlt5OC9/7SXkRSCAhfSxxoSUgBm33OH+IkwbdpgoqsSsUg7y3uh+IICI/Qg4BBWr3U2i39RpmycbxMq4ew==}
+  '@eslint-community/regexpp@4.12.4':
+    resolution: {integrity: sha512-1qH3WeISXHFS8P3QI0lntHlMrlfTh1OarxlRbPNDEkSCqoyXC3apBE7MDyRKOL8HpuW48aQtff30wvEFww/4ww==}
     engines: {node: ^12.0.0 || ^14.0.0 || >=16.0.0}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -1313,8 +1313,8 @@ packages:
     resolution: {integrity: sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g==}
     engines: {node: '>=0.10.0'}
 
-  extendscript-compat@1.2.0:
-    resolution: {integrity: sha512-lvHT1np2y60D77Z+0Roz8fEEaYYlt8EjC38l3FTtR4EfkQLAibNk8ed309LCYS8GaovXsFfj8rol7a4cxrgoNw==}
+  extendscript-compat@1.2.1:
+    resolution: {integrity: sha512-cqt2lNnOr9KV32TPJxGbomnRxRWR9vulzgiPO+04g8rb/+RvbJXwGVDGT8fAiVkTdTHgO6X3rB//revV4uqYzg==}
     engines: {node: '>=22'}
     peerDependencies:
       rollup: ^4.0.0
@@ -2232,7 +2232,7 @@ snapshots:
       '@babel/helper-string-parser': 7.29.7
       '@babel/helper-validator-identifier': 7.29.7
 
-  '@eslint-community/regexpp@4.12.2': {}
+  '@eslint-community/regexpp@4.12.4': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
@@ -2587,10 +2587,10 @@ snapshots:
 
   esutils@2.0.3: {}
 
-  extendscript-compat@1.2.0(rollup@4.67.4):
+  extendscript-compat@1.2.1(rollup@4.67.4):
     dependencies:
       '@babel/core': 7.29.7
-      '@eslint-community/regexpp': 4.12.2
+      '@eslint-community/regexpp': 4.12.4
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
       acorn: 8.19.0
